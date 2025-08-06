@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <title>অর্থনীতি কুইজ</title>
+</head>
+<body>
+<h2>অর্থনীতি কুইজ</h2>
+<form action="/submit" method="post">
+    <input type="hidden" name="studentId" th:value="${studentId}" />
+    <p>১. বাংলাদেশের অর্থনীতির প্রধান খাত কোনটি?</p>
+    <input type="radio" name="q1" value="কৃষি" required /> কৃষি<br />
+    <input type="radio" name="q1" value="তথ্য প্রযুক্তি" /> তথ্য প্রযুক্তি<br />
+    <input type="radio" name="q1" value="পর্যটন" /> পর্যটন<br />
+    <input type="radio" name="q1" value="মহাকাশ বিজ্ঞান" /> মহাকাশ বিজ্ঞান<br />
+
+    <p>২. মুদ্রাস্ফীতি কী নির্দেশ করে?</p>
+    <input type="radio" name="q2" value="অর্থনৈতিক মন্দা" required /> অর্থনৈতিক মন্দা<br />
+    <input type="radio" name="q2" value="পণ্যের দামের ঊর্ধ্বগতি" /> পণ্যের দামের ঊর্ধ্বগতি<br />
+    <input type="radio" name="q2" value="জনসংখ্যা বৃদ্ধি" /> জনসংখ্যা বৃদ্ধি<br />
+    <input type="radio" name="q2" value="রপ্তানি হ্রাস" /> রপ্তানি হ্রাস<br />
+
+    <button type="submit">জমা দিন</button>
+</form>
+</body>
+</html>
